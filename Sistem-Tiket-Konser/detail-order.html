@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Concerta Order Detail</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="detail-order.js"></script>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo"> <img src="images/icon.png" alt="logo-concerta"></div>
+    <nav>
+      <a href="home-page.html">Home</a>
+      <a href="history.html">History</a>
+      <a href="about-us.html">About Us</a>
+    </nav>
+    <div class="auth-buttons">
+      <a href="sign-in.html" class="btn-outline">Log Out</a>
+    </div>
+  </header>
+
+  <main class="detail-main">
+    <section class="detail-heading">
+      <p class="eyebrow">Order Summary</p>
+      <h1>Review your order before checkout</h1>
+      <p>Pastikan tiket kamu benar dengan ringkasan kursi, harga, dan total pembayaran.</p>
+    </section>
+
+    <section class="detail-card">
+      <div class="detail-card-inner detail-view-active">
+        <div class="detail-card-left">
+          <img id="order-image" src="images/softworldtour.jpg" alt="Concert">
+        </div>
+
+        <div class="detail-card-right">
+          <div class="order-summary-header">
+            <h2>ORDER SUMMARY</h2>
+            <div class="detail-line"></div>
+          </div>
+
+          <div class="order-summary-list">
+            <div class="order-summary-item">
+              <span>🎫</span>
+              <div>
+                <strong id="order-title">Soft World Tour</strong>
+                <small id="order-type">VIP ticket</small>
+              </div>
+            </div>
+            <div class="order-summary-item">
+              <span>👤</span>
+              <div>
+                <strong id="order-artist">LANY</strong>
+                <small>Guest artist</small>
+              </div>
+            </div>
+            <div class="order-summary-item">
+              <span>📅</span>
+              <div>
+                <strong id="order-date">30 October 2026</strong>
+                <small id="order-venue">Jakarta, Indonesia Arena</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="order-summary-panel">
+            <span class="ticket-type-pill" id="order-type-pill">VIP</span>
+            <div class="quantity-selector">
+              <button class="qty-button" id="qty-minus">−</button>
+              <span class="qty-value" id="qty-value">1</span>
+              <button class="qty-button" id="qty-plus">+</button>
+            </div>
+          </div>
+
+          <div class="detail-price detail-price-order">
+            <span>Subtotal</span>
+            <strong id="subtotal">Rp 2.500.000</strong>
+          </div>
+          <div class="detail-price detail-price-order">
+            <span>Tax (10%)</span>
+            <strong id="tax">Rp 250.000</strong>
+          </div>
+          <div class="detail-price detail-price-order">
+            <span>Platform Fee</span>
+            <strong>Rp 5.000</strong>
+          </div>
+
+          <div class="detail-line"></div>
+
+          <div class="detail-price detail-total">
+            <span>Total</span>
+            <strong id="total">Rp 2.755.000</strong>
+          </div>
+
+          <div class="detail-actions">
+            <a href="detail-transaksi.html" class="search-button">Checkout</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="detail-actions">
+      <a href="home-page.html" class="signin-btn">Back</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>Copyrights © Concerta. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

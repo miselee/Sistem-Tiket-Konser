@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Concerta Ticket Detail</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="detail-ticket.js"></script>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo"> <img src="images/icon.png" alt="logo-concerta"></div>
+    <nav>
+      <a href="home-page.html">Home</a>
+      <a href="history.html">History</a>
+      <a href="about-us.html">About Us</a>
+    </nav>
+    <div class="auth-buttons">
+      <a href="sign-in.html" class="btn-outline">Log Out</a>
+    </div>
+  </header>
+
+  <main class="detail-main">
+    <section class="detail-heading">
+      <p class="eyebrow">Ticket Detail</p>
+      <h1>Choose your ticket and find the best seat</h1>
+      <p>Switch between VIP and Regular for full ticket information, pricing, and availability.</p>
+    </section>
+
+    <section class="detail-card detail-card-active" id="ticket-card">
+      <div class="detail-card-tabs">
+        <button class="detail-switch-btn active" data-target="vip-card">VIP</button>
+        <button class="detail-switch-btn" data-target="regular-card">Regular</button>
+      </div>
+
+      <div class="detail-card-inner detail-view-active" id="vip-card">
+        <div class="detail-card-left">
+          <img id="concert-image-vip" src="images/main-pict-dashboard.png" alt="Concert">
+        </div>
+        <div class="detail-card-right">
+          <div class="detail-card-top">
+            <span class="eyebrow" id="concert-title-vip">Concert Title</span>
+            <span class="ticket-type-pill">VIP</span>
+          </div>
+          <h2>VIP Ticket</h2>
+          <div class="detail-line"></div>
+
+          <div class="detail-meta">
+            <div><strong>Artist</strong><span id="concert-artist-vip">Artist</span></div>
+            <div><strong>Date</strong><span id="concert-date-vip">Date</span></div>
+            <div><strong>Venue</strong><span id="concert-venue-vip">Venue</span></div>
+            <div><strong>Seats</strong><span>Front Row | Premium Lounge</span></div>
+          </div>
+
+          <div class="detail-price">
+            <span>Total Price</span>
+            <strong id="vip-price">Rp 2.500.000</strong>
+          </div>
+
+          <div class="detail-actions">
+            <a href="detail-order.html" class="search-button">Order Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="detail-card-inner" id="regular-card">
+        <div class="detail-card-left">
+          <img id="concert-image-regular" src="images/main-pict-dashboard.png" alt="Concert">
+        </div>
+        <div class="detail-card-right">
+          <div class="detail-card-top">
+            <span class="eyebrow" id="concert-title-regular">Concert Title</span>
+            <span class="ticket-type-pill">Regular</span>
+          </div>
+          <h2>Regular Ticket</h2>
+          <div class="detail-line"></div>
+
+          <div class="detail-meta">
+            <div><strong>Artist</strong><span id="concert-artist-regular">Artist</span></div>
+            <div><strong>Date</strong><span id="concert-date-regular">Date</span></div>
+            <div><strong>Venue</strong><span id="concert-venue-regular">Venue</span></div>
+            <div><strong>Seats</strong><span>Standard Floor | General Admission</span></div>
+          </div>
+
+          <div class="detail-price">
+            <span>Total Price</span>
+            <strong id="regular-price">Rp 1.500.000</strong>
+          </div>
+
+          <div class="detail-actions">
+            <a href="detail-order.html" class="signin-btn">Order Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="detail-actions">
+      <a href="home-page.html" class="signin-btn">Back</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>Copyrights © Concerta. All rights reserved.</p>
+  </footer>
+
+  
+
+</body>
+</html>

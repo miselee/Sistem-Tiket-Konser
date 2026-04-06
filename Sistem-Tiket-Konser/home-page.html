@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Concerta Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo"> <img src="images/icon.png" alt="logo-concerta"></div>
+    <nav>
+      <a href="home-page.html" class="active">Home</a>
+      <a href="history.html">History</a>
+      <a href="about-us.html">About Us</a>
+    </nav>
+    <div class="auth-buttons">
+      <a href="sign-in.html" class="btn-outline">Log Out</a>
+    </div>
+  </header>
+
+  <main class="home-page">
+    <section class="hero-page">
+      <div class="hero-content">
+        <span class="eyebrow">Find your dream concert</span>
+        <h1>Find Your Dream Concert Here!</h1>
+        <a href="#upcoming" class="search-button">Search Concert</a>
+      </div>
+    </section>
+
+    <section id="upcoming" class="upcoming-section">
+      <div class="section-head">
+        <h2>Upcoming Concert</h2>
+        <span class="section-line"></span>
+      </div>
+
+      <div class="concert-grid">
+        <a href="detail-ticket.html" class="concert-card" data-title="Soft World Tour" data-artist="LANY" data-date="30 October 2026" data-venue="Jakarta, Indonesia Arena" data-image="images/softworldtour.jpg" data-price-vip="2500000" data-price-regular="1500000">
+          <img src="images/softworldtour.jpg" alt="Soft World Tour" class="concert-image">
+          <div class="concert-content">
+            <span class="concert-label">Soft World Tour</span>
+            <div class="concert-meta">
+              <span>30 October 2026</span>
+              <span>Jakarta, Indonesia Arena</span>
+            </div>
+            <p class="concert-price">Rp1.500.000-2.500.000</p>
+          </div>
+        </a>
+
+        <a href="detail-ticket.html" class="concert-card" data-title="Prambanan Jazz 2026" data-artist="Various Artists" data-date="3, 4, 5 July 2026" data-venue="Yogyakarta, Prambanan" data-image="images/prambananjazz.jpg" data-price-vip="2500000" data-price-regular="1500000">
+          <img src="images/prambananjazz.jpg" alt="Prambanan Jazz 2026" class="concert-image">
+          <div class="concert-content">
+            <span class="concert-label">Prambanan Jazz 2026</span>
+            <div class="concert-meta">
+              <span>3, 4, 5 July 2026</span>
+              <span>Yogyakarta, Prambanan</span>
+            </div>
+            <p class="concert-price">Rp1.500.000-2.500.000</p>
+          </div>
+        </a>
+
+        <a href="detail-ticket.html" class="concert-card sold-out" data-title="Java Jazz Festival 2026" data-artist="Various Artists" data-date="31 May 2026" data-venue="Jakarta, Jakarta Concert Hall" data-image="images/pist-login.png" data-price-vip="2500000" data-price-regular="1500000">
+          <img src="images/pist-login.png" alt="Java Jazz Festival 2026" class="concert-image">
+          <div class="concert-content">
+            <span class="concert-label">Java Jazz Festival 2026</span>
+            <div class="concert-meta">
+              <span>31 May 2026</span>
+              <span>Jakarta, Jakarta Concert Hall</span>
+            </div>
+            <p class="concert-price">Rp1.500.000-2.500.000</p>
+          </div>
+        </a>
+
+        <a href="detail-ticket.html" class="concert-card" data-title="NIKI World Tour 2026" data-artist="NIKI" data-date="12 October 2026" data-venue="Jakarta, Indonesia Arena" data-image="images/@nikizefanya.jpg" data-price-vip="2500000" data-price-regular="1500000">
+          <img src="images/@nikizefanya.jpg" alt="NIKI World Tour 2026" class="concert-image">
+          <div class="concert-content">
+            <span class="concert-label">NIKI World Tour 2026</span>
+            <div class="concert-meta">
+              <span>12 October 2026</span>
+              <span>Jakarta, Indonesia Arena</span>
+            </div>
+            <p class="concert-price">Rp1.500.000-2.500.000</p>
+          </div>
+        </a>
+
+        <a href="detail-ticket.html" class="concert-card sold-out" data-title="Lost In Heaven" data-artist="Chase Atlantic" data-date="22 December 2026" data-venue="Jakarta, Stadion GBK" data-image="images/Chase Atlantic.jpg" data-price-vip="2500000" data-price-regular="1500000">
+          <img src="images/Chase Atlantic.jpg" alt="Lost In Heaven" class="concert-image">
+          <div class="concert-content">
+            <span class="concert-label">Lost In Heaven</span>
+            <div class="concert-meta">
+              <span>22 December 2026</span>
+              <span>Jakarta, Stadion GBK</span>
+            </div>
+            <p class="concert-price">Rp1.500.000-2.500.000</p>
+          </div>
+        </a>
+
+        <a href="detail-ticket.html" class="concert-card" data-title="The Wourld Tour 2026" data-artist="The Neighbourhood" data-date="18 July 2026" data-venue="Jakarta, Istora Senayan" data-image="images/tnh.jpg" data-price-vip="2500000" data-price-regular="1500000">
+          <img src="images/tnh.jpg" alt="The Wourld Tour 2026" class="concert-image">
+          <div class="concert-content">
+            <span class="concert-label">The Wourld Tour 2026</span>
+            <div class="concert-meta">
+              <span>18 July 2026</span>
+              <span>Jakarta, Istora Senayan</span>
+            </div>
+            <p class="concert-price">Rp1.500.000-2.500.000</p>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Copyrights © Concerta. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.concert-card').forEach(card => {
+      card.addEventListener('click', function(e) {
+        e.preventDefault();
+        const concertData = {
+          title: this.dataset.title,
+          artist: this.dataset.artist,
+          date: this.dataset.date,
+          venue: this.dataset.venue,
+          image: this.dataset.image,
+          priceVip: this.dataset.priceVip,
+          priceRegular: this.dataset.priceRegular
+        };
+        localStorage.setItem('selectedConcert', JSON.stringify(concertData));
+        window.location.href = 'detail-ticket.html';
+      });
+    });
+  </script>
+
+</body>
+</html>
